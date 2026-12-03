@@ -92,7 +92,7 @@ export default function BlogCard({ post }) {
               </div>
 
               <span
-                className="w-9 h-9 rounded-full bg-[var(--accent-tag-bg)] border border-[var(--accent-tag-border)] flex items-center justify-center text-[var(--accent-tag-text)] group-hover:bg-[#F5A00B] group-hover:text-[#1B2433] group-hover:border-[#F5A00B] transition-colors duration-200 relative z-20"
+                className="w-9 h-9 rounded-full bg-[var(--accent-tag-bg)] border border-[var(--accent-tag-border)] flex items-center justify-center text-[var(--accent-tag-text)] group-hover:bg-[#F5A00B] group-hover:text-[#1B2433] group-hover:border-[#F5A00B] transition-colors duration-200 relative z-20 pointer-events-none"
                 aria-hidden="true"
               >
                 <ArrowUpRight size={16} />
