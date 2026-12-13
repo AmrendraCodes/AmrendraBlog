@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import TiltCard from "./ui/TiltCard";
+import CaseStudyCardImage from "./CaseStudyCardImage";
 
 const BANNER_CONFIGS = [
   {
@@ -30,6 +31,12 @@ export default function CaseStudyCard({ study, index = 0 }) {
       <article className="group bg-[var(--bg-card)] rounded-3xl overflow-hidden border border-[var(--border-card)] shadow-sm hover:shadow-md hover:border-[#F5A00B]/50 transition-all duration-300 relative h-full flex flex-col justify-between">
         {/* Visual Header Banner with Guaranteed Dark Contrast Scrim */}
         <div className={`relative h-44 ${bannerConfig.bg} p-6 flex flex-col justify-between overflow-hidden text-white`}>
+          <CaseStudyCardImage
+            src={study.coverImage}
+            alt={`${study.title} project preview`}
+            fallbackClass={bannerConfig.bg}
+          />
+
           {/* Permanent dark gradient scrim overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
           
