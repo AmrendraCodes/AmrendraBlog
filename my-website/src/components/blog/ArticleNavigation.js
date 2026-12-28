@@ -17,7 +17,7 @@ export default function ArticleNavigation({ prev, next }) {
       {/* Previous Post */}
       {prev ? (
         <Link
-          href={`/resources/blog/${prev.slug}`}
+          href={`/blog/${prev.slug}`}
           className="group flex flex-col p-5 bg-[var(--section-alt-bg)] border border-[var(--card-border)] rounded-xl card-interactive no-underline"
         >
           <span className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)] mb-2 flex items-center gap-1.5">
@@ -43,7 +43,7 @@ export default function ArticleNavigation({ prev, next }) {
       {/* Next Post */}
       {next ? (
         <Link
-          href={`/resources/blog/${next.slug}`}
+          href={`/blog/${next.slug}`}
           className="group flex flex-col p-5 bg-[var(--section-alt-bg)] border border-[var(--card-border)] rounded-xl card-interactive no-underline text-right"
         >
           <span className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)] mb-2 flex items-center gap-1.5 justify-end">

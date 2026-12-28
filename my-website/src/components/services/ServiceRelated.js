@@ -73,7 +73,7 @@ export default function ServiceRelated({ relatedServices = [], relatedBlogSlugs 
                 {relatedBlogSlugs.map((slug) => (
                   <Link
                     key={slug}
-                    href={`/resources/blog/${slug}`}
+                    href={`/blog/${slug}`}
                     className="group flex items-center justify-between p-4 rounded-xl bg-[var(--background)] border border-[var(--card-border)] card-interactive"
                   >
                     <span className="text-sm font-semibold text-[var(--text-heading)] group-hover:text-[#F59E0B] transition-colors line-clamp-1 pr-4">
@@ -102,7 +102,7 @@ export default function ServiceRelated({ relatedServices = [], relatedBlogSlugs 
                 {relatedCaseStudySlugs.map((slug) => (
                   <Link
                     key={slug}
-                    href={`/resources/case-studies/${slug}`}
+                    href={`/case-studies/${slug}`}
                     className="group flex items-center justify-between p-4 rounded-xl bg-[var(--background)] border border-[var(--card-border)] card-interactive"
                   >
                     <span className="text-sm font-semibold text-[var(--text-heading)] group-hover:text-[#F59E0B] transition-colors line-clamp-1 pr-4">

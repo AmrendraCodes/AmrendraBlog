@@ -43,7 +43,7 @@ const resourceCards = [
     description: "Technical tutorials and industry insights",
     badge: "Technical Articles",
     icon: BookOpen,
-    href: "/resources/blog",
+    href: "/blog",
     cta: "Read Articles",
     features: [
       "Deep dives into React 19 & Next.js 16",
@@ -57,7 +57,7 @@ const resourceCards = [
       "See how real businesses solved problems using our engineering solutions.",
     badge: "Client Success",
     icon: FolderCheck,
-    href: "/resources/case-studies",
+    href: "/case-studies",
     cta: "View Case Studies",
     features: [
       "Real-world project breakdowns & ROI metrics",

@@ -20,7 +20,7 @@ export default function RelatedPosts({ posts }) {
         {posts.map((post) => (
           <Link
             key={post.slug}
-            href={`/resources/blog/${post.slug}`}
+            href={`/blog/${post.slug}`}
             className="group bg-[var(--section-alt-bg)]/40 border border-white/5 rounded-2xl overflow-hidden card-interactive no-underline flex flex-col relative"
           >
             {/* Image */}

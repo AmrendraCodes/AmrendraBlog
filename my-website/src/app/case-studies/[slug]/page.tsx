@@ -23,12 +23,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${study.title} — Case Study`,
     description: study.description,
     alternates: {
-      canonical: `/resources/case-studies/${slug}`,
+      canonical: `/case-studies/${slug}`,
     },
     openGraph: {
       title: `${study.title} — Case Study`,
       description: study.description,
-      url: `${siteMetadata.siteUrl}/resources/case-studies/${slug}`,
+      url: `${siteMetadata.siteUrl}/case-studies/${slug}`,
       type: "article",
       publishedTime: study.publishedAt,
       authors: [siteMetadata.author],
@@ -70,7 +70,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
             {/* Back Link */}
             <Link
-              href="/resources/case-studies"
+              href="/case-studies"
               className="group inline-flex items-center gap-2 text-sm font-semibold text-[var(--text-muted)] hover:text-[#F59E0B] transition-colors mb-8 no-underline"
             >
               <ArrowLeft size={16} className="transition-transform duration-200 " />
@@ -224,7 +224,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
               {/* Back Link */}
               <Link
-                href="/resources/case-studies"
+                href="/case-studies"
                 className="group flex items-center justify-center gap-2 w-full px-6 py-3 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] text-[var(--foreground)] font-bold text-sm transition-colors duration-200  hover:border-[#F59E0B]/40 hover:text-[#F59E0B]  no-underline"
               >
                 <ArrowLeft size={16} className="transition-transform duration-200 " />

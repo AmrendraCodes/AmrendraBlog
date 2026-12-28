@@ -21,7 +21,7 @@ export default function NotFound() {
             Go Back Home
           </Link>
           <Link
-            href="/resources/blog"
+            href="/blog"
             className="w-full sm:w-auto px-8 py-3.5 bg-[var(--card-bg)] border border-[var(--card-border)] text-[var(--foreground)] rounded-full font-bold hover:bg-[var(--card-bg-hover)] hover:border-[#F59E0B]/50 hover:text-[#F59E0B] transition-colors no-underline inline-flex items-center justify-center"
           >
             Read the Blog

@@ -25,8 +25,8 @@ export default function VisitorTracker() {
         tracked = true;
         try {
           let slug = null;
-          if (pathname?.startsWith('/resources/blog/')) {
-            slug = pathname.replace('/resources/blog/', '');
+          if (pathname?.startsWith('/blog/')) {
+            slug = pathname.replace('/blog/', '');
           }
 
           await fetch('/api/track', {

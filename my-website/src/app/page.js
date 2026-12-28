@@ -54,7 +54,7 @@ export default async function Home() {
     readTime: post.readTime,
     image: post.image,
     slug: post.slug,
-    link: `/resources/blog/${post.slug}`,
+    link: `/blog/${post.slug}`,
     tags: post.tags || [],
     author: post.author || "Amrendra Kumar",
     authorImage: "/profile-photo.jpeg",

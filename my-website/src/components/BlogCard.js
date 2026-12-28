@@ -7,7 +7,7 @@ import { ArrowUpRight, Calendar, Clock } from "lucide-react";
 import TiltCard from "./ui/TiltCard";
 
 export default function BlogCard({ post }) {
-  const postLink = post.link || `/resources/blog/${post.slug}`;
+  const postLink = post.link || `/blog/${post.slug}`;
   const rawImage = post.image?.trim();
   const defaultFallback = "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=800&auto=format&fit=crop";
   const [imgSrc, setImgSrc] = useState(rawImage || defaultFallback);

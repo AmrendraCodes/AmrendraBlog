@@ -13,12 +13,12 @@ export const metadata = {
   title: "Blog & Technical Articles | Code with Amrendra",
   description: "Read the latest technical articles, tutorials, and engineering insights from Code with Amrendra.",
   alternates: {
-    canonical: "/resources/blog",
+    canonical: "/blog",
   },
   openGraph: {
     title: "Blog & Technical Articles | Code with Amrendra",
     description: "Read the latest technical articles, tutorials, and engineering insights from Code with Amrendra.",
-    url: `${siteMetadata.siteUrl}/resources/blog`,
+    url: `${siteMetadata.siteUrl}/blog`,
     images: [
       {
         url: "/images/og-blog.png",
@@ -51,7 +51,7 @@ export default async function BlogPage() {
     publishedAt: post.publishedAt,
     readTime: post.readTime,
     image: post.image,
-    link: `/resources/blog/${post.slug}`,
+    link: `/blog/${post.slug}`,
     views: post.views || 0,
   }));
 
@@ -61,7 +61,7 @@ export default async function BlogPage() {
         data={getCollectionPageSchema({
           name: "Blog — Code with Amrendra",
           description: "Deep dives into architecture, scaling, and engineering workflows.",
-          url: `${siteMetadata.siteUrl}/resources/blog`,
+          url: `${siteMetadata.siteUrl}/blog`,
         })}
       />
       <HeroSection />

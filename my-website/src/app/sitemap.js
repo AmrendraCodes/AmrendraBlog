@@ -32,13 +32,13 @@ export default async function sitemap() {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/resources/blog`,
+      url: `${baseUrl}/blog`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/resources/case-studies`,
+      url: `${baseUrl}/case-studies`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.8,
@@ -106,7 +106,7 @@ export default async function sitemap() {
   // 3. Dynamic Blog Posts
   const posts = (await getPostSummariesAsync()) || [];
   const blogUrls = posts.map((post) => ({
-    url: `${baseUrl}/resources/blog/${post.slug}`,
+    url: `${baseUrl}/blog/${post.slug}`,
     lastModified: post.date ? new Date(post.date) : new Date(),
     changeFrequency: 'weekly',
     priority: 0.7,
@@ -115,7 +115,7 @@ export default async function sitemap() {
   // 4. Dynamic Case Studies
   const caseStudies = getAllCaseStudies() || [];
   const caseStudyUrls = caseStudies.map((study) => ({
-    url: `${baseUrl}/resources/case-studies/${study.slug}`,
+    url: `${baseUrl}/case-studies/${study.slug}`,
     lastModified: study.publishedAt ? new Date(study.publishedAt) : new Date(),
     changeFrequency: 'weekly',
     priority: 0.7,

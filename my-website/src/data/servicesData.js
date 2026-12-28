@@ -386,7 +386,7 @@ export const SERVICES_DATA = [
     hero: {
       tagline: "A Developer Who Writes — Not a Writer Who Googles",
       heading: "Technical Content That Ranks and Actually Teaches Something",
-      description: "I'm a developer who writes. Not a content agency that outsources to non-technical writers and adds \"comprehensive\" before every noun. Every article on codewithamrendra.in/resources/blog is something I researched, wrote, and coded the examples for myself. If you need technical content for a SaaS blog, developer documentation, or an SEO-driven content strategy — that's what I do, and the proof is on this site.",
+      description: "I'm a developer who writes. Not a content agency that outsources to non-technical writers and adds \"comprehensive\" before every noun. Every article on codewithamrendra.in/blog is something I researched, wrote, and coded the examples for myself. If you need technical content for a SaaS blog, developer documentation, or an SEO-driven content strategy — that's what I do, and the proof is on this site.",
     },
 
     problems: [
@@ -475,7 +475,7 @@ export const SERVICES_DATA = [
       },
       {
         title: "A Living Portfolio as Proof",
-        description: "Don't take my word for it — browse codewithamrendra.in/resources/blog. That's my technical writing in practice, ranking for real keywords, with real code examples.",
+        description: "Don't take my word for it — browse codewithamrendra.in/blog. That's my technical writing in practice, ranking for real keywords, with real code examples.",
       },
     ],
 
@@ -520,7 +520,7 @@ export const SERVICES_DATA = [
       subtitle: "Technical writing from someone who actually builds software — not a content agency with a developer vocabulary list.",
       reasons: [
         { icon: "Search", title: "A Developer Who Writes", description: "I build Next.js apps and then write about building them. The technical accuracy isn't something I research — it's what I do every day." },
-        { icon: "Zap", title: "Live Portfolio as Proof", description: "codewithamrendra.in/resources/blog isn't a sample page — it's my actual production content, ranking for real keywords, with real code examples." },
+        { icon: "Zap", title: "Live Portfolio as Proof", description: "codewithamrendra.in/blog isn't a sample page — it's my actual production content, ranking for real keywords, with real code examples." },
         { icon: "Target", title: "SEO Grounded in Data, Not Promises", description: "I'll show you the keyword research, the search volume numbers, and the competitive analysis. No \"trust me, this will rank\" without evidence." },
         { icon: "Infinity", title: "Content as a Long-Term Asset", description: "I build content strategies that compound. Articles published 6 months ago still bring traffic today. That's the point — and it's measurable." },
       ],

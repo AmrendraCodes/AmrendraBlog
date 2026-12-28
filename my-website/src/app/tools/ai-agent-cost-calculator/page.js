@@ -288,14 +288,14 @@ export default function AiAgentCostCalculatorPage() {
             <div className="text-slate-300 text-base leading-relaxed space-y-4 font-normal">
               <p>
                 Many engineering teams budget exclusively for model API tokens, only to discover at billing time that token fees accounted for less than 40% of their total cloud invoice. As detailed in our analysis on{' '}
-                <Link href="/resources/blog/ai-agents-replacing-saas-seats" className="text-[#F59E0B] font-semibold underline hover:text-amber-400 transition-colors">
+                <Link href="/blog/ai-agents-replacing-saas-seats" className="text-[#F59E0B] font-semibold underline hover:text-amber-400 transition-colors">
                   why AI agents are replacing SaaS seats in 2026
                 </Link>
                 , the enterprise agent stack includes vector indices (Pinecone, Qdrant), containerized execution runtimes, observability tracing, and external integration licenses.
               </p>
               <p>
                 Similarly, when implementing retrieval systems, such as in a{' '}
-                <Link href="/resources/blog/rag-chatbot-for-your-business-website" className="text-[#F59E0B] font-semibold underline hover:text-amber-400 transition-colors">
+                <Link href="/blog/rag-chatbot-for-your-business-website" className="text-[#F59E0B] font-semibold underline hover:text-amber-400 transition-colors">
                   RAG chatbot architecture
                 </Link>
                 , ongoing vector storage, chunk re-ranking endpoints, and document synchronization pipelines represent essential, continuous fixed costs.

@@ -84,23 +84,23 @@ const nextConfig = {
         permanent: false,
       },
       {
-        source: '/blog',
-        destination: '/resources/blog',
+        source: '/resources/blog',
+        destination: '/blog',
         permanent: true,
       },
       {
-        source: '/blog/:slug*',
-        destination: '/resources/blog/:slug*',
+        source: '/resources/blog/:slug*',
+        destination: '/blog/:slug*',
         permanent: true,
       },
       {
-        source: '/case-studies',
-        destination: '/resources/case-studies',
+        source: '/resources/case-studies',
+        destination: '/case-studies',
         permanent: true,
       },
       {
-        source: '/case-studies/:slug*',
-        destination: '/resources/case-studies/:slug*',
+        source: '/resources/case-studies/:slug*',
+        destination: '/case-studies/:slug*',
         permanent: true,
       },
       {

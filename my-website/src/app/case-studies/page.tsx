@@ -9,13 +9,13 @@ export const metadata = {
   description:
     "Real-world project case studies — architecture decisions, tech stack deep dives, and measurable outcomes from frontend and full-stack projects.",
   alternates: {
-    canonical: "/resources/case-studies",
+    canonical: "/case-studies",
   },
   openGraph: {
     title: "Case Studies | Code with Amrendra",
     description:
       "Real-world project case studies — architecture decisions, tech stack deep dives, and measurable outcomes.",
-    url: `${siteMetadata.siteUrl}/resources/case-studies`,
+    url: `${siteMetadata.siteUrl}/case-studies`,
     images: [
       {
         url: "/images/og-default.png",
@@ -43,7 +43,7 @@ export default function CaseStudiesPage() {
         data={getCollectionPageSchema({
           name: "Case Studies — Code with Amrendra",
           description: "Real-world project case studies and architectural outcomes.",
-          url: `${siteMetadata.siteUrl}/resources/case-studies`,
+          url: `${siteMetadata.siteUrl}/case-studies`,
         })}
       />
 

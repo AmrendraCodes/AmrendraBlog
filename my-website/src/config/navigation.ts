@@ -29,7 +29,7 @@ export const RESOURCES_DROPDOWN_ITEMS: ResourceDropdownItem[] = [
   {
     title: "Blog",
     subtitle: "Latest technical articles, deep dives & engineering tutorials",
-    href: "/resources/blog",
+    href: "/blog",
     icon: BookOpen,
     badge: "Articles",
     ctaText: "Read Articles",
@@ -37,7 +37,7 @@ export const RESOURCES_DROPDOWN_ITEMS: ResourceDropdownItem[] = [
   {
     title: "Case Studies",
     subtitle: "Real client success stories, architecture decisions & results",
-    href: "/resources/case-studies",
+    href: "/case-studies",
     icon: FolderCheck,
     badge: "Client Work",
     ctaText: "View Case Studies",

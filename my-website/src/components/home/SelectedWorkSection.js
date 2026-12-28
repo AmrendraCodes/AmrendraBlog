@@ -32,7 +32,7 @@ export default function SelectedWorkSection({ caseStudies = [], featuredPosts = 
                 Featured Case Studies
               </h3>
               <Link
-                href="/resources/case-studies"
+                href="/case-studies"
                 className="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0B1F3A] dark:text-[#F59E0B] hover:underline"
               >
                 <span>View All Case Studies</span>
@@ -56,7 +56,7 @@ export default function SelectedWorkSection({ caseStudies = [], featuredPosts = 
                 Technical Insights &amp; Articles
               </h3>
               <Link
-                href="/resources/blog"
+                href="/blog"
                 className="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0B1F3A] dark:text-[#F59E0B] hover:underline"
               >
                 <span>View All Articles</span>

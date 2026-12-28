@@ -76,7 +76,7 @@ export default function AboutPage() {
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto mb-10">
                 <Link
-                  href="/resources/blog"
+                  href="/blog"
                   className="group inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-2xl bg-[#F59E0B] hover:bg-[#D97706] text-[#0B1F3A] font-bold text-base transition-colors duration-200 shadow-[var(--shadow-glow)]     w-full sm:w-auto"
                 >
                   <span>View Articles</span>

@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const metaTitle = post.metaTitle || post.title || 'Blog Article | Code with Amrendra';
   const metaDesc = post.metaDescription || post.description || post.excerpt || siteMetadata.description;
-  const canonicalUrl = post.canonicalUrl || `${siteMetadata.siteUrl}/resources/blog/${slug}`;
+  const canonicalUrl = post.canonicalUrl || `${siteMetadata.siteUrl}/blog/${slug}`;
   const postImage = post.ogImage || post.image || post.featuredImage || siteMetadata.ogImage;
   const ogAlt = post.ogImageAlt || post.imageAlt || metaTitle;
   const keywords = [
@@ -97,7 +97,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     notFound();
   }
 
-  const canonicalUrl = post.canonicalUrl || `${siteMetadata.siteUrl}/resources/blog/${slug}`;
+  const canonicalUrl = post.canonicalUrl || `${siteMetadata.siteUrl}/blog/${slug}`;
   // headings computed after FAQ content decision below
   const [relatedPosts, { prev, next }] = await Promise.all([
     getRelatedPostsAsync(slug, 3),
@@ -121,10 +121,10 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", url: siteMetadata.siteUrl },
     { name: "Resources", url: `${siteMetadata.siteUrl}/resources` },
-    { name: "Blog", url: `${siteMetadata.siteUrl}/resources/blog` },
+    { name: "Blog", url: `${siteMetadata.siteUrl}/blog` },
     {
       name: post.title,
-      url: `${siteMetadata.siteUrl}/resources/blog/${post.slug}`,
+      url: `${siteMetadata.siteUrl}/blog/${post.slug}`,
     },
   ]);
 
@@ -172,12 +172,12 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 items={[
                   { label: "Home", href: "/" },
                   { label: "Resources", href: "/resources" },
-                  { label: "Blog", href: "/resources/blog" },
+                  { label: "Blog", href: "/blog" },
                   { label: post.category || "Article", href: post.categorySlug ? `/category/${post.categorySlug}` : undefined },
                 ]}
               />
               <Link
-                href="/resources/blog"
+                href="/blog"
                 className="group inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[#F59E0B] transition-colors no-underline"
               >
                 <ArrowLeft size={14} className="transition-transform duration-200 group-hover:-translate-x-1" />

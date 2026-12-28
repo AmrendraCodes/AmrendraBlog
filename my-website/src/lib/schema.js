@@ -171,7 +171,7 @@ export function getCollectionPageSchema({ name, description, url }) {
 export function getBlogPostSchema({ title, description, slug, canonicalUrl, image, datePublished, dateModified, author, category, wordCount, tags }) {
   const formattedPublishedDate = formatDate(datePublished);
   const formattedModifiedDate = formatDate(dateModified) || formattedPublishedDate;
-  const defaultCanonical = `https://www.codewithamrendra.in/resources/blog/${slug}`;
+  const defaultCanonical = `https://www.codewithamrendra.in/blog/${slug}`;
   const toSafeUrl = (value, fallback) => {
     if (typeof value !== 'string' || !value.trim()) return fallback;
     try {

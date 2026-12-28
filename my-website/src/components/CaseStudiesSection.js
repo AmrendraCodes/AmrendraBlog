@@ -23,7 +23,7 @@ export default function CaseStudiesSection({ caseStudies }) {
           </div>
 
           <Link
-            href="/resources/case-studies"
+            href="/case-studies"
             className="group inline-flex items-center gap-2 text-sm font-bold text-[var(--accent-tag-text)] hover:text-[#F5A00B] shrink-0 no-underline"
           >
             <span>View All Case Studies</span>

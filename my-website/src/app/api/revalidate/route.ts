@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 export const dynamic = "force-dynamic";
 
-const STATIC_CONTENT_PATHS = new Set(["/", "/resources", "/resources/blog", "/categories"]);
+const STATIC_CONTENT_PATHS = new Set(["/", "/resources", "/blog", "/categories"]);
 
 function isContentPath(path: unknown): path is string {
   if (typeof path !== "string") return false;

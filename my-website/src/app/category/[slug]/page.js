@@ -137,7 +137,7 @@ export default async function CategoryPage({ params }) {
         {posts.length === 0 ? (
           <div className="text-center py-20">
             <p className="text-xl text-slate-500 dark:text-slate-400 mb-6">No articles found in this category yet.</p>
-            <Link href="/resources/blog" className="px-8 py-3.5 bg-[#F59E0B] text-[#0B1F3A] font-bold rounded-full hover:bg-[#D97706] transition-colors inline-flex items-center shadow-md">
+            <Link href="/blog" className="px-8 py-3.5 bg-[#F59E0B] text-[#0B1F3A] font-bold rounded-full hover:bg-[#D97706] transition-colors inline-flex items-center shadow-md">
               Browse All Articles
             </Link>
           </div>
