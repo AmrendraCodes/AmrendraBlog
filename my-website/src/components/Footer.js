@@ -122,7 +122,7 @@ export default function Footer() {
               </h3>
               <ul className="space-y-3.5 p-0 m-0 list-none text-xs sm:text-sm">
                 {[
-                  { name: "Engineering Blog", href: "/resources/blog" },
+                  { name: "Engineering Blog", href: "/blog" },
                   { name: "Case Studies", href: "/resources/case-studies" },
                   { name: "Developer Tools", href: "/tools" },
                   { name: "React", href: "/category/react" },

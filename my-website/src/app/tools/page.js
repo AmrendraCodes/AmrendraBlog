@@ -592,7 +592,7 @@ export default function ToolsPage() {
                   </Link>{" "}
                   and the{" "}
                   <Link
-                    href="/resources/blog"
+                    href="/blog"
                     className="text-[#F59E0B] hover:underline font-semibold"
                   >
                     Engineering Blog

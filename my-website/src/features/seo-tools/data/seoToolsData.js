@@ -179,19 +179,19 @@ export const RELEVANT_BLOG_POSTS = [
   {
     title: 'Google Spam Updates & Content Ranking Impact',
     slug: 'google-september-2026-spam-update-check-impact',
-    route: '/resources/blog/google-september-2026-spam-update-check-impact',
+    route: '/blog/google-september-2026-spam-update-check-impact',
     excerpt: 'Practical ways to audit site traffic shifts, safeguard content quality, and optimize for helpfulness.',
   },
   {
     title: 'How Much Does a Next.js Website Cost in 2026?',
     slug: 'how-much-does-a-nextjs-website-cost-in-2026',
-    route: '/resources/blog/how-much-does-a-nextjs-website-cost-in-2026',
+    route: '/blog/how-much-does-a-nextjs-website-cost-in-2026',
     excerpt: 'Comprehensive pricing breakdown, architecture decisions, and hosting considerations for modern web apps.',
   },
   {
     title: 'Track Search & AI Traffic Shifts in GA4',
     slug: 'check-chatgpt-traffic-drop-ga4',
-    route: '/resources/blog/check-chatgpt-traffic-drop-ga4',
+    route: '/blog/check-chatgpt-traffic-drop-ga4',
     excerpt: 'How to monitor referral traffic drops, segment AI bot visits, and adapt your on-page strategy in Google Analytics 4.',
   },
 ];

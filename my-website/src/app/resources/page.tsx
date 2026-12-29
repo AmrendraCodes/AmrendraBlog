@@ -4,7 +4,6 @@ import { BookOpen, FolderCheck, ArrowRight, Sparkles, Code2 } from "lucide-react
 import JsonLd from "@/components/JsonLd";
 import { getCollectionPageSchema } from "@/lib/schema";
 import { siteMetadata } from "@/config/seo";
-import TiltCard from "@/components/ui/TiltCard";
 
 export const metadata = {
   title: "Resources | Insights & Case Studies | Code with Amrendra",
@@ -106,13 +105,12 @@ export default function ResourcesPage() {
           {resourceCards.map((card) => {
             const Icon = card.icon;
             return (
-              <TiltCard key={card.title} className="h-full">
-                <article className="group bg-[var(--card-bg)] rounded-3xl p-8 lg:p-10 border border-[rgba(255,255,255,0.08)] dark:border-[#1E293B] shadow-[var(--shadow-card)]  transition-colors duration-200 relative h-full flex flex-col justify-between overflow-hidden">
+              <article key={card.title} className="group bg-[var(--card-bg)] rounded-3xl p-8 lg:p-10 border border-[rgba(255,255,255,0.08)] dark:border-[#1E293B] shadow-[var(--shadow-card)]  transition-colors duration-200 relative h-full flex flex-col justify-between overflow-hidden">
                   {/* Subtle Card Header Gradient */}
-                  <div className="absolute top-0 left-0 right-0 h-[4px] bg-gradient-to-r from-[#0B1F3A] via-[#F59E0B] to-[#D97706] opacity-80  transition-opacity" />
+                  <div className="absolute top-0 left-0 right-0 h-[4px] bg-gradient-to-r from-[#0B1F3A] via-[#F59E0B] to-[#D97706] opacity-80 transition-opacity pointer-events-none" />
 
                   {/* Clickable Overlay Link */}
-                  <Link href={card.href} className="absolute inset-0 z-0" aria-label={`View ${card.title}`} />
+                  <Link href={card.href} className="absolute inset-0 z-10" aria-label={`View ${card.title}`} />
 
                   <div>
                     {/* Top Row: Icon + Badge */}
@@ -149,17 +147,16 @@ export default function ResourcesPage() {
                   </div>
 
                   {/* CTA Button Link */}
-                  <div className="pt-2 relative z-10">
+                  <div className="pt-2 relative z-20">
                     <Link
                       href={card.href}
-                      className="group/btn inline-flex items-center justify-center gap-3 w-full bg-[#F59E0B] hover:bg-[#D97706] text-[#0B1F3A] font-bold text-base py-4 px-8 rounded-2xl border-none cursor-pointer transition-colors duration-200 shadow-[0_4px_20px_rgba(245,158,11,0.3)]   no-underline "
+                      className="group/btn inline-flex items-center justify-center gap-3 w-full bg-[#F59E0B] hover:bg-[#D97706] text-[#0B1F3A] font-bold text-base py-4 px-8 rounded-2xl border-none cursor-pointer transition-colors duration-200 shadow-[0_4px_20px_rgba(245,158,11,0.3)] no-underline relative z-20"
                     >
                       <span>{card.cta}</span>
                       <ArrowRight size={18} className="transition-transform duration-200 group-hover/btn:translate-x-1" />
                     </Link>
                   </div>
                 </article>
-              </TiltCard>
             );
           })}
         </div>

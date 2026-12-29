@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Calendar, Clock } from "lucide-react";
-import TiltCard from "./ui/TiltCard";
 
 export default function BlogCard({ post }) {
   const postLink = post.link || `/blog/${post.slug}`;
@@ -13,7 +12,6 @@ export default function BlogCard({ post }) {
   const [imgSrc, setImgSrc] = useState(rawImage || defaultFallback);
 
   return (
-    <TiltCard className="h-full" maxTilt={6}>
       <article className="group relative bg-[var(--bg-card)] rounded-3xl overflow-hidden border border-[var(--border-card)] shadow-sm hover:shadow-md hover:border-[#F5A00B]/50 transition-all duration-300 h-full flex flex-col justify-between">
         {/* Thumbnail / Header */}
         <div className="relative aspect-video overflow-hidden bg-slate-950">
@@ -101,6 +99,5 @@ export default function BlogCard({ post }) {
           </div>
         </div>
       </article>
-    </TiltCard>
   );
 }

@@ -55,7 +55,7 @@ export default function HomeClient({ caseStudies, featuredPosts }) {
                 </p>
               </div>
               <Link
-                href="/resources/blog"
+                href="/blog"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[var(--accent-tag-text)] hover:text-[#F5A00B] shrink-0 no-underline"
               >
                 <span>View All Articles</span>
