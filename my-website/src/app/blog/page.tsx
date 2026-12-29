@@ -7,7 +7,7 @@ import { siteMetadata } from "@/config/seo";
 
 // Avoid querying the CMS for every reader. Next refreshes this list in the
 // background while visitors continue to receive the cached page.
-export const revalidate = 300;
+export const revalidate = 30;
 
 export const metadata = {
   title: "Blog & Technical Articles | Code with Amrendra",
